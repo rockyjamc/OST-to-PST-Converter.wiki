@@ -6,11 +6,17 @@
 **Pasos del método manual sobre cómo convertir OST a formato PST**
 
 ● Inicie Outlook en su sistema.
+
 ● Haga clic derecho en el botón "Archivo".
+
 ● Ahora, presione la pestaña "Importar y exportar".
+
 ● Vaya a la pestaña "Siguiente".
+
 ● Ahora, haga clic en los archivos PST que necesita convertir.
+
 ● Luego, explore los archivos en la ubicación seleccionada.
+
 ● Haga clic en la opción "Finalizar".
 
 
