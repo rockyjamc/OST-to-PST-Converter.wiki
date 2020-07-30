@@ -7,11 +7,17 @@ Importa manualmente il file OST in Office 365
 Non esiste un modo diretto per importare i file di Outlook in Office 365, tuttavia l'utente può importare i propri file di Outlook utilizzando il processo manuale.
 
 ● Scarica, installa ed esegui Outlook sul tuo sistema.
+
 ● Fare clic sull'opzione "File" e selezionare l'opzione "Importa ed esporta".
+
 ● Fai clic sul pulsante "Avanti" e scegli il file PST che desideri convertire.
+
 ● Sfoglia il file nella posizione desiderata e fai clic sul pulsante "Fine".
+
 ● Rinominare il file e creare una password.
+
 ● Fai clic sull'opzione "Fine".
+
 
 Importa file OST in Office 365 direttamente usando KDETools OST in Office 365
 
