@@ -6,6 +6,7 @@ Muitos usuários pesquisam na internet para exportar OST para PST em um curto es
 Conheça duas maneiras de exportar OST para PST
 
 1. O método manual para exportar OST para PST.
+
 2. Uma ferramenta de terceiros para exportar OST para PST diretamente.
 
 Método 1:
@@ -13,13 +14,21 @@ Método 1:
 Aprenda a exportar OST para PST manualmente
 
 ● Abra seu Outlook.
+
 ● Clique na guia "Abrir e exportar".
+
 ● Agora, abra o botão "Importar e exportar".
+
 ● Em seguida, clique na opção "Exportar".
+
 ● Clique com o botão direito do mouse no botão "Avançar".
+
 ● Selecione as pastas que você precisa exportar para o formato de arquivo PST.
+
 ● Clique duas vezes na opção "Avançar".
+
 ● Agora, navegue pelos itens no local selecionado.
+
 ● Clique em "OK".
 
 ![](https://www.kdetools.com/aximg/ost/6.0/export-ost.png)
